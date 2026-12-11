@@ -65,7 +65,7 @@ a { color: var(--rose); }
   color: #8F848A;
 }
 .skyline { margin-top: 2.25rem; }
-.skyline svg { display: block; width: 100%; height: clamp(230px, 34vw, 430px); }
+.skyline svg { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 400; }
 .skyline .fade { opacity: 0; animation: appear 1.2s ease .1s forwards; }
 @keyframes appear { to { opacity: 1; } }
 .skyline .ferry-move { animation: sail 75s linear infinite; transform: translateX(-180px); }
@@ -251,7 +251,7 @@ footer { background: var(--grey); border-top: 2px solid var(--grey-deep); paddin
     <p class="sub">MS in Marketing at UT Austin McCombs.<br>Austin, TX &amp; Seattle, WA.</p>
   </div>
   <div class="skyline" aria-hidden="true">
-    <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE3D4" stop-opacity=".95"/><stop offset="1" stop-color="#FFE3D4" stop-opacity="0"/></radialGradient>
         <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C8B8E0"/><stop offset="1" stop-color="#EBD3E2"/></linearGradient>
